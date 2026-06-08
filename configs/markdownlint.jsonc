@@ -1,0 +1,35 @@
+{
+  // Copy to project root as `.markdownlint.jsonc` when installing Style Kit.
+  // If the target project already has a markdownlint config, merge instead of overwrite.
+  "extends": "./node_modules/markdownlint/style/prettier.json",
+
+  // === Structure rules ===
+  "MD001": true,
+  "MD003": { "style": "atx" },
+  "MD004": { "style": "dash" },
+  "MD007": { "indent": 2 },
+  "MD022": true,
+  "MD024": true,
+  "MD025": true,
+  "MD026": { "punctuation": ".,;:!?，。；：！？" },
+  "MD036": true,
+  "MD040": true,
+  "MD045": true,
+  "MD049": { "style": "asterisk" },
+  "MD047": true,
+
+  // === Whitespace rules ===
+  "MD013": false,
+  "MD009": true,
+  "MD012": { "maximum": 1 },
+  "MD018": true,
+  "MD030": { "ul_single": 1, "ol_single": 1, "ul_multi": 1, "ol_multi": 1 },
+  "MD027": true,
+
+  // === Content rules ===
+  "MD033": false,
+  "MD041": false,
+  // MD059 enforces the style-guide rule against weak link text (这里 / 点击 / here ...).
+  "MD059": { "prohibited_texts": ["这里", "点击", "点击这里", "查看", "click here", "here", "link", "more"] },
+  "MD060": false
+}

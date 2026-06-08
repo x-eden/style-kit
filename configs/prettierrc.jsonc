@@ -1,0 +1,11 @@
+{
+  // Copy to project root as `.prettierrc.jsonc` when installing Style Kit.
+  // proseWrap: "preserve" keeps intentional Chinese prose line breaks.
+  "proseWrap": "preserve",
+  "printWidth": 100,
+  "tabWidth": 2,
+  "endOfLine": "lf",
+  "embeddedLanguageFormatting": "off",
+  "singleQuote": false,
+  "bracketSpacing": true
+}

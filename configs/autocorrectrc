@@ -1,0 +1,40 @@
+# AutoCorrect configuration for Chinese Markdown writing
+# Copy to project root as `.autocorrectrc` when installing Style Kit.
+# Reference: https://github.com/huacnlee/autocorrect
+#
+# 能力边界（重要）：
+# - AutoCorrect 负责「盘古之白」空格与「半角 ↔ 全角」标点。
+# - AutoCorrect 不会把弯引号或直引号转成直角引号「」，也不会把
+#   `--` / `...` 转成 `——` / `……`。这些规则由人工或编辑器代办，
+#   不由本工具强制。详见 ../rules/style-guide.md。
+# - 注意：`fullwidth` 会把中文语境下的引号规整为全角 “”，而非直角「」；
+#   若坚持直角引号，需在格式化后人工替换。
+
+rules:
+  space-word: 1                 # 盘古之白：CJK 与英文、数字之间加空格
+  space-punctuation: 1          # 标点与文字之间空格规整
+  space-bracket: 1              # CJK 与括号之间空格规整
+  space-backticks: 1            # CJK 与行内代码之间空格规整
+  space-dash: 1                 # 破折号周围空格规整
+  fullwidth: 1                  # 中文语境标点转全角
+  no-space-fullwidth: 1         # 全角标点与中文之间不留空格
+  no-space-fullwidth-quote: 1   # 全角引号周围空格规整
+  halfwidth-word: 1             # 全角英文字母与数字转半角
+  halfwidth-punctuation: 1      # 英文语境下标点转半角
+  spellcheck: 0                 # 技术文档术语灵活，默认关闭
+
+context:
+  codeblock: 0                  # 默认不改写代码块内容，避免误伤命令与配置
+
+# spellcheck 默认关闭；如需开启，可在此声明项目专有名词的标准写法。
+spellcheck:
+  words:
+    - GitHub
+    - macOS
+    - iPhone
+    - Markdown
+    - Obsidian
+    - YAML
+    - Prettier
+    - markdownlint
+    - AutoCorrect
